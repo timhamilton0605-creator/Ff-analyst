@@ -1,155 +1,155 @@
 {
-  "week": 12,
+  "week": 13,
   "avg_wins": {
-    "1": 10.34,
-    "2": 5.58,
-    "3": 6.39,
-    "4": 8.42,
-    "5": 3.61,
-    "6": 6.36,
-    "7": 4.98,
-    "8": 7.66,
-    "9": 8.02,
-    "10": 7.64
+    "1": 10.79,
+    "2": 5.84,
+    "3": 6.89,
+    "4": 7.6,
+    "5": 2.21,
+    "6": 6.16,
+    "7": 5.4,
+    "8": 7.86,
+    "9": 8.14,
+    "10": 8.11
   },
   "playoff_odds": {
     "1": 100.0,
-    "2": 29.9,
-    "3": 56.6,
-    "4": 98.8,
+    "2": 31.6,
+    "3": 67.1,
+    "4": 98.0,
     "5": 0.0,
-    "6": 44.5,
-    "7": 0.5,
-    "8": 98.3,
-    "9": 98.0,
-    "10": 73.5
+    "6": 24.9,
+    "7": 0.0,
+    "8": 92.6,
+    "9": 95.8,
+    "10": 90.0
   },
   "my_roster": [
     {
       "name": "Jaxon Smith-Njigba",
       "position": "WR",
-      "season_avg": 27.1,
-      "this_week_proj": 30.3,
-      "opponent": "SF",
-      "matchup": 14.9,
-      "season_total": 362.0
+      "season_avg": 27.2,
+      "this_week_proj": 35.3,
+      "opponent": "DAL",
+      "matchup": 17.6,
+      "season_total": 369.6
     },
     {
       "name": "Jonah Coleman",
       "position": "RB",
-      "season_avg": 25.0,
-      "this_week_proj": 24.9,
-      "opponent": "PIT",
-      "matchup": 13.7,
-      "season_total": 149.9
+      "season_avg": 22.6,
+      "this_week_proj": 22.5,
+      "opponent": "MIA",
+      "matchup": 14.1,
+      "season_total": 135.2
     },
     {
       "name": "Christian McCaffrey",
       "position": "RB",
-      "season_avg": 22.8,
-      "this_week_proj": 18.6,
-      "opponent": "SEA",
-      "matchup": 11.2,
-      "season_total": 283.9
+      "season_avg": 22.5,
+      "this_week_proj": 20.5,
+      "opponent": "NYG",
+      "matchup": 12.9,
+      "season_total": 288.2
     },
     {
       "name": "Christian Watson",
       "position": "WR",
-      "season_avg": 18.8,
-      "this_week_proj": 13.4,
-      "opponent": "LAR",
-      "matchup": 9.5,
-      "season_total": 227.7
+      "season_avg": 18.6,
+      "this_week_proj": 17.4,
+      "opponent": "NO",
+      "matchup": 12.4,
+      "season_total": 238.9
     },
     {
       "name": "Caleb Williams",
       "position": "QB",
-      "season_avg": 17.6,
-      "this_week_proj": 20.9,
-      "opponent": "DET",
-      "matchup": 21.2,
-      "season_total": 186.2
+      "season_avg": 18.6,
+      "this_week_proj": 14.5,
+      "opponent": "JAX",
+      "matchup": 13.8,
+      "season_total": 178.1
     },
     {
       "name": "Emmett Johnson",
       "position": "RB",
-      "season_avg": 16.7,
-      "this_week_proj": 15.3,
-      "opponent": "BUF",
-      "matchup": 12.6,
-      "season_total": 66.8
+      "season_avg": 17.3,
+      "this_week_proj": 12.1,
+      "opponent": "LAR",
+      "matchup": 9.5,
+      "season_total": 110.6
     },
     {
       "name": "Mike Evans",
       "position": "WR",
-      "season_avg": 16.3,
-      "this_week_proj": 12.4,
-      "opponent": "SEA",
-      "matchup": 10.2,
-      "season_total": 151.2
+      "season_avg": 15.0,
+      "this_week_proj": 14.6,
+      "opponent": "NYG",
+      "matchup": 12.9,
+      "season_total": 119.8
     },
     {
       "name": "Breece Hall",
       "position": "RB",
-      "season_avg": 14.8,
-      "this_week_proj": 16.3,
-      "opponent": "MIA",
-      "matchup": 15.1,
-      "season_total": 89.0
+      "season_avg": 13.0,
+      "this_week_proj": 13.0,
+      "opponent": "BYE",
+      "matchup": null,
+      "season_total": 91.3
     },
     {
       "name": "DJ Moore",
       "position": "WR",
-      "season_avg": 12.9,
-      "this_week_proj": 10.3,
-      "opponent": "KC",
-      "matchup": 10.7,
-      "season_total": 103.0
+      "season_avg": 11.8,
+      "this_week_proj": 13.6,
+      "opponent": "NE",
+      "matchup": 15.2,
+      "season_total": 106.5
     },
     {
-      "name": "Ka'imi Fairbairn",
-      "position": "K",
-      "season_avg": 9.8,
-      "this_week_proj": 12.7,
-      "opponent": "BAL",
-      "matchup": 14.3,
-      "season_total": 126.1
-    },
-    {
-      "name": "Mark Andrews",
+      "name": "Tucker Kraft",
       "position": "TE",
-      "season_avg": 6.3,
-      "this_week_proj": 5.7,
-      "opponent": "HOU",
-      "matchup": 10.0,
-      "season_total": 54.7
+      "season_avg": 8.8,
+      "this_week_proj": 9.9,
+      "opponent": "NO",
+      "matchup": 12.1,
+      "season_total": 116.5
     },
     {
-      "name": "Chiefs D/ST",
+      "name": "Steelers D/ST",
       "position": "D/ST",
-      "season_avg": 6.1,
-      "this_week_proj": 4.3,
-      "opponent": "BUF",
-      "matchup": -3.0,
-      "season_total": 55.9
+      "season_avg": 7.2,
+      "this_week_proj": 5.1,
+      "opponent": "HOU",
+      "matchup": 0.5,
+      "season_total": 75.1
     },
     {
       "name": "Kaelon Black",
       "position": "RB",
-      "season_avg": 5.5,
-      "this_week_proj": 4.5,
-      "opponent": "SEA",
-      "matchup": 11.2,
-      "season_total": 54.8
+      "season_avg": 5.0,
+      "this_week_proj": 4.6,
+      "opponent": "NYG",
+      "matchup": 12.9,
+      "season_total": 55.4
     },
     {
       "name": "Jordyn Tyson",
       "position": "WR",
-      "season_avg": 2.0,
-      "this_week_proj": 1.8,
-      "opponent": "CIN",
-      "matchup": 12.0,
-      "season_total": 2.0
+      "season_avg": 4.4,
+      "this_week_proj": 5.0,
+      "opponent": "GB",
+      "matchup": 15.1,
+      "season_total": 8.8
+    },
+    {
+      "name": "Sam Roush",
+      "position": "TE",
+      "season_avg": 1.4,
+      "this_week_proj": 1.0,
+      "opponent": "JAX",
+      "matchup": 6.0,
+      "season_total": 0
     }
   ],
   "free_agents": {
@@ -157,153 +157,153 @@
       {
         "name": "Jacoby Brissett",
         "mean": 24.3,
-        "season_total": 205.9
+        "season_total": 196.1
       },
       {
         "name": "Lamar Jackson",
         "mean": 19.7,
-        "season_total": 137.7
-      },
-      {
-        "name": "Jared Goff",
-        "mean": 16.5,
-        "season_total": 238.2
+        "season_total": 118.0
       },
       {
         "name": "Matthew Stafford",
         "mean": 16.2,
-        "season_total": 212.1
+        "season_total": 199.3
       },
       {
         "name": "Jalen Hurts",
         "mean": 15.5,
-        "season_total": 123.9
+        "season_total": 108.4
+      },
+      {
+        "name": "Jordan Love",
+        "mean": 15.2,
+        "season_total": 233.6
       }
     ],
     "RB": [
       {
         "name": "Dameon Pierce",
         "mean": 15.0,
-        "season_total": 75.0
+        "season_total": 60.0
       },
       {
         "name": "Braelon Allen",
         "mean": 13.8,
-        "season_total": 164.3
+        "season_total": 158.9
       },
       {
         "name": "Emanuel Wilson",
         "mean": 12.6,
-        "season_total": 113.7
+        "season_total": 101.1
+      },
+      {
+        "name": "Alvin Kamara",
+        "mean": 11.3,
+        "season_total": 122.1
       },
       {
         "name": "Rachaad White",
         "mean": 8.4,
-        "season_total": 101.2
+        "season_total": 95.3
       },
       {
         "name": "De'Von Achane",
         "mean": 8.2,
-        "season_total": 49.2
+        "season_total": 41.0
       },
       {
         "name": "Woody Marks",
         "mean": 8.0,
-        "season_total": 102.5
+        "season_total": 103.2
       },
       {
         "name": "TreVeyon Henderson",
         "mean": 6.6,
-        "season_total": 53.7
-      },
-      {
-        "name": "Jordan Mason",
-        "mean": 6.6,
-        "season_total": 57.2
+        "season_total": 47.0
       }
     ],
     "WR": [
       {
-        "name": "Davante Adams",
-        "mean": 17.3,
-        "season_total": 156.0
+        "name": "Omar Cooper Jr.",
+        "mean": 18.6,
+        "season_total": 101.9
       },
       {
         "name": "Michael Wilson",
         "mean": 13.5,
-        "season_total": 162.2
+        "season_total": 148.7
       },
       {
         "name": "Germie Bernard",
         "mean": 13.1,
-        "season_total": 117.2
+        "season_total": 110.9
+      },
+      {
+        "name": "Romeo Doubs",
+        "mean": 11.6,
+        "season_total": 81.3
       },
       {
         "name": "Rashod Bateman",
         "mean": 11.4,
-        "season_total": 111.4
+        "season_total": 100.0
+      },
+      {
+        "name": "Tre Tucker",
+        "mean": 10.6,
+        "season_total": 144.7
       },
       {
         "name": "Malik Washington",
         "mean": 9.9,
-        "season_total": 126.1
+        "season_total": 119.4
       },
       {
         "name": "Devaughn Vele",
         "mean": 9.9,
-        "season_total": 137.2
-      },
-      {
-        "name": "Mack Hollins",
-        "mean": 9.8,
-        "season_total": 87.7
+        "season_total": 139.0
       },
       {
         "name": "Terry McLaurin",
         "mean": 9.2,
-        "season_total": 73.6
+        "season_total": 64.4
       },
       {
         "name": "Wan'Dale Robinson",
         "mean": 9.0,
-        "season_total": 108.4
-      },
-      {
-        "name": "Makai Lemon",
-        "mean": 8.8,
-        "season_total": 101.3
+        "season_total": 99.4
       }
     ],
     "TE": [
       {
         "name": "Dallas Goedert",
         "mean": 10.7,
-        "season_total": 110.8
+        "season_total": 102.0
       },
       {
         "name": "Juwan Johnson",
         "mean": 10.6,
-        "season_total": 115.6
-      },
-      {
-        "name": "Tucker Kraft",
-        "mean": 9.3,
-        "season_total": 121.3
+        "season_total": 105.0
       },
       {
         "name": "Jake Ferguson",
         "mean": 9.1,
-        "season_total": 81.8
+        "season_total": 72.8
       },
       {
         "name": "Hunter Henry",
         "mean": 7.7,
-        "season_total": 107.4
+        "season_total": 108.5
+      },
+      {
+        "name": "Mark Andrews",
+        "mean": 6.3,
+        "season_total": 94.8
       }
     ]
   },
   "this_week": {
-    "opponent": "Domination",
-    "win_prob": 81.2
+    "opponent": "Abu Seve",
+    "win_prob": 90.3
   }
 }
